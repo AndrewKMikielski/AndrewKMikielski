@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hello, I Am Andrew Mikielski 👋
 
+I am an Adult Learner who is dedicated to completing a career change to become a Software Engineer. 
 <!--
 **AndrewKMikielski/AndrewKMikielski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
